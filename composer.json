@@ -1,0 +1,20 @@
+{
+    "name": "ceng361/movie-recommender",
+    "description": "Movie Recommendation System - CENG 361 Web Programming Project",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "src/Core/View.php"
+        ]
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "scripts": {
+        "start": "php -S localhost:8000 -t public"
+    }
+}
